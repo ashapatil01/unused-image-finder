@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unused Image Finder</title>
+  </head>
+  <body>
+    <h1>Unused Image Finder</h1>
+
+    <div class="status-bar" id="statusBar">Ready to extract sprites</div>
+
+    <div id="uploadControls">
+      <div class="upload-section">
+        <h3>1. Upload atlas Files Of Spine</h3>
+        <div class="drop-zone" id="atlasDropZone">
+          Drop atlas files here or click to upload
+          <input
+            type="file"
+            id="atlasInput"
+            accept=".atlas"
+            style="display: none"
+            multiple
+          />
+        </div>
+      </div>
+
+      <div class="upload-section">
+        <h3>2. Upload JSON Data Of Spritesheet</h3>
+        <div class="drop-zone" id="jsonDropZone">
+          Drop JSON file here or click to upload
+          <input
+            type="file"
+            id="jsonInput"
+            accept=".json"
+            style="display: none"
+            multiple
+          />
+        </div>
+      </div>
+
+      <div class="upload-section">
+        <h3>3. Upload Sprite Sheet Image</h3>
+        <div class="drop-zone" id="imageDropZone">
+          Drop PNG file here or click to upload
+          <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+            style="display: none"
+            multiple
+          />
+        </div>
+      </div>
+    </div>
+
+    <div id="console"></div>
+    <div class="search-section">
+      <input type="text" placeholder="Search..." id="searchInput" />
+      <button id="downloadAllBtn">Download All</button>
+    </div>
+
+    <div class="preview" id="preview"></div>
+  </body>
+</html>
